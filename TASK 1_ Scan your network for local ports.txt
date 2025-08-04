@@ -1,0 +1,31 @@
+﻿TASK 1: Scan your network for local ports
+
+
+OPEN PORTS ON MY LOCAL IP RANGE
+
+
+  
+
+
+
+Research common services running on those ports
+
+
+  
+
+Identify potential security risk from open ports
+  
+
+
+
+PORT 445/TCP: Risk level : HIGH/CRITICAL
+
+
+PORT 135/TCP:
+RISK LEVEL : HIGH/CRITICAL
+
+
+PORT 139/TCP: risk level : low
+
+
+PORT 903/TCP: risk level : low
